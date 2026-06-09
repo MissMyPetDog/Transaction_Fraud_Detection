@@ -1,0 +1,14 @@
+# Data is NOT committed: contains personal attributes (birth year, country, KYC)
+# and large files (transactions.csv ~99MB exceeds GitHub's 100MB limit).
+data/
+datasets/
+*.zip
+*.csv
+
+# Notebook / Python cruft
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
